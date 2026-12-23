@@ -1,0 +1,1 @@
+SELECT * FROM vw_einvoice_readiness ORDER BY month_key;

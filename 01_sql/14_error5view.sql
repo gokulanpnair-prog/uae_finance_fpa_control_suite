@@ -1,0 +1,1 @@
+SELECT account_code, COUNT(*), SUM(amount_aed) FROM fact_gl_actuals WHERE entity_id = 'ENT_DIFC' AND account_code IN ('4010','4020','4030') GROUP BY account_code;

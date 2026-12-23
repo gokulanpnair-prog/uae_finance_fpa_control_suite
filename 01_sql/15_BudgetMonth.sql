@@ -1,0 +1,1 @@
+SELECT generate_series(DATE '2026-01-01', DATE '2026-12-01', INTERVAL '1 month')::date AS budget_month;

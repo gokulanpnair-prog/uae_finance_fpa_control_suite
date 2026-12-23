@@ -1,0 +1,1 @@
+UPDATE fact_gl_actuals SET amount_aed=65000,approver_id=NULL WHERE txn_id IN (SELECT txn_id FROM fact_gl_actuals WHERE account_code IN ('5010','6010','6020','6030','6040','6050','6060')AND txn_id BETWEEN 'TXN0100' AND 'TXN0600'ORDER BY txn_id LIMIT 5);

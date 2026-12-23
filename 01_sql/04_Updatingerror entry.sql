@@ -1,0 +1,1 @@
+UPDATE fact_gl_actuals SET (counterparty_id,invoice_no,amount_aed)=(SELECT counterparty_id,invoice_no,amount_aed FROM fact_gl_actuals WHERE txn_id='TXN0001')WHERE txn_id='TXN1795';
