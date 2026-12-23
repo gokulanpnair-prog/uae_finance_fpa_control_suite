@@ -1,0 +1,81 @@
+-- UAE Finance Project: database uae_finance_suite
+-- Part 1: create the 5 tables
+
+CREATE TABLE dim_entities (
+  entity_id VARCHAR(20) PRIMARY KEY,
+  entity_name VARCHAR(100) NOT NULL,
+  jurisdiction VARCHAR(20) NOT NULL,
+  vat_trn VARCHAR(20),
+  annual_rev_tier VARCHAR(20) NOT NULL
+);
+
+CREATE TABLE dim_accounts (
+  account_code VARCHAR(10) PRIMARY KEY,
+  account_name VARCHAR(100) NOT NULL,
+  statement_type VARCHAR(10) NOT NULL,
+  category VARCHAR(50) NOT NULL,
+  is_qualifying_qfzp BOOLEAN NOT NULL
+);
+
+CREATE TABLE fact_gl_actuals (
+  txn_id VARCHAR(20) PRIMARY KEY,
+  posting_date DATE NOT NULL,
+  entity_id VARCHAR(20) NOT NULL REFERENCES dim_entities(entity_id),
+  account_code VARCHAR(10) NOT NULL REFERENCES dim_accounts(account_code),
+  counterparty_id VARCHAR(20) NOT NULL,
+  invoice_no VARCHAR(30) NOT NULL,
+  currency VARCHAR(3) NOT NULL,
+  amount_aed NUMERIC(14,2) NOT NULL,
+  vat_amount_aed NUMERIC(14,2) NOT NULL,
+  e_invoice_status VARCHAR(20) NOT NULL,
+  approver_id VARCHAR(20)
+);
+
+CREATE TABLE fact_budget (
+  budget_month DATE NOT NULL,
+  entity_id VARCHAR(20) NOT NULL REFERENCES dim_entities(entity_id),
+  account_code VARCHAR(10) NOT NULL REFERENCES dim_accounts(account_code),
+  budget_aed NUMERIC(14,2) NOT NULL,
+  forecast_v1_aed NUMERIC(14,2) NOT NULL,
+  PRIMARY KEY (budget_month, entity_id, account_code)
+);
+
+CREATE TABLE fact_fund_nav (
+  nav_date DATE NOT NULL,
+  fund_id VARCHAR(20) NOT NULL,
+  share_class VARCHAR(10) NOT NULL,
+  aum_aed NUMERIC(16,2) NOT NULL,
+  nav_per_unit NUMERIC(10,4) NOT NULL,
+  mgmt_fee_bps NUMERIC(6,2) NOT NULL,
+  net_subscriptions_aed NUMERIC(14,2) NOT NULL,
+  top_investor_share_pct NUMERIC(5,2) NOT NULL,
+  PRIMARY KEY (nav_date, fund_id, share_class)
+);
+
+-- Part 2: fill the list tables
+
+INSERT INTO dim_entities VALUES
+('ENT_DIFC', 'Falcon DIFC Asset Management Ltd', 'DIFC_QFZP', '100112233400003', 'GE_50M'),
+('ENT_MAIN', 'Falcon Mainland Operating Services LLC', 'Mainland', '100556677800003', 'GE_50M');
+
+INSERT INTO dim_accounts VALUES
+('4010', 'Management Fee Revenue', 'PL', 'Revenue', TRUE),
+('4020', 'Non-Qualifying Mainland Advisory', 'PL', 'Revenue', FALSE),
+('4030', 'Mainland Corporate Services', 'PL', 'Revenue', TRUE),
+('5010', 'Sub-Advisory and Custody Fees', 'PL', 'Direct_Cost', TRUE),
+('6010', 'Staff Salaries and Gratuity', 'PL', 'Opex', TRUE),
+('6020', 'Office Lease', 'PL', 'Opex', TRUE),
+('6030', 'Bloomberg and Data Licenses', 'PL', 'Opex', TRUE),
+('6040', 'Audit and Regulatory Fees', 'PL', 'Opex', TRUE),
+('6050', 'IT and Cloud Subscriptions', 'PL', 'Opex', TRUE),
+('6060', 'Client Travel and Entertainment', 'PL', 'Opex', TRUE);
+
+-- Part 3: basic practice queries
+
+SELECT account_code, account_name FROM dim_accounts;
+
+SELECT * FROM dim_accounts WHERE category = 'Opex';
+
+SELECT category, COUNT(*) FROM dim_accounts GROUP BY category;
+
+SELECT account_code, account_name FROM dim_accounts WHERE is_qualifying_qfzp = FALSE;

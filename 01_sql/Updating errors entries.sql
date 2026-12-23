@@ -1,0 +1,1 @@
+SELECT invoice_no,COUNT(*) FROM fact_gl_actuals GROUP BY Invoice_no HAVING COUNT(*)>1;

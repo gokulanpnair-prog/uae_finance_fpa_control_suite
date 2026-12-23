@@ -1,0 +1,1 @@
+SELECT * FROM vw_pbi_actuals_vs_budget;
