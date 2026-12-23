@@ -1,1 +1,0 @@
-SELECT * FROM vw_pbi_control_exceptions;

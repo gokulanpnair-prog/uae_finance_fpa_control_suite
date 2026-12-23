@@ -1,1 +1,0 @@
-SELECT txn_id,account_code,amount_aed,approver_id FROM fact_gl_actuals WHERE amount_aed>50000;

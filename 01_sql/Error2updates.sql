@@ -1,1 +1,0 @@
-UPDATE fact_gl_actuals SET e_invoice_status='PDF_LEGACY' WHERE txn_id IN (SELECT txn_id FROM fact_gl_actuals WHERE entity_id='ENT_MAIN' AND account_code='4030' AND txn_id<'TXN1795' ORDER BY txn_id LIMIT 8);

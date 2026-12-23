@@ -1,1 +1,0 @@
-UPDATE fact_gl_actuals SET posting_date=DATE '2026-03-14' WHERE txn_id IN ('TXN0700','TXN0701','TXN0702');

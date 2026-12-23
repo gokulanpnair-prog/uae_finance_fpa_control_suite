@@ -1,1 +1,0 @@
-SELECT account_code, SUM(amount_aed) AS actual_aed FROM fact_gl_actuals GROUP BY account_code ORDER BY account_code;

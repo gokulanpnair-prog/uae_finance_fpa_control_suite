@@ -1,1 +1,0 @@
-SELECT * FROM vw_monthly_tb;

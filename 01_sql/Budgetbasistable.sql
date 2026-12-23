@@ -1,1 +1,0 @@
-CREATE TABLE dim_budget_assumptions (account_code VARCHAR(10) PRIMARY KEY, driver_pct NUMERIC(5,2), basis VARCHAR(100));

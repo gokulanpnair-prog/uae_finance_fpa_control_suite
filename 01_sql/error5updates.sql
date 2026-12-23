@@ -1,1 +1,0 @@
-UPDATE fact_gl_actuals SET account_code = '4020' WHERE txn_id IN (SELECT txn_id FROM fact_gl_actuals WHERE entity_id = 'ENT_DIFC' AND account_code = '4010' AND txn_id < 'TXN1795' ORDER BY txn_id LIMIT 7);

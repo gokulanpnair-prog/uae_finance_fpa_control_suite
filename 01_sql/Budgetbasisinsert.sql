@@ -1,1 +1,0 @@
-INSERT INTO dim_budget_assumptions VALUES ('4010',8,'Fee growth from clients'),('4020',4,'Small growth to protect 5% rule'),('4030',6,'Steady demand'),('5010',7,'Moves with revenue'),('6010',6,'Yearly salary increment'),('6020',0,'Fixed by lease contract'),('6030',5,'Vendor price rise'),('6040',3,'Small yearly rise'),('6050',10,'More cloud usage'),('6060',4,'Inflation');

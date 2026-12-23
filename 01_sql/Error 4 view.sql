@@ -1,1 +1,0 @@
-SELECT txn_id, posting_date, EXTRACT (DOW FROM posting_date) AS day_no FROM fact_gl_actuals WHERE EXTRACT(DOW FROM posting_date) IN(0,6);

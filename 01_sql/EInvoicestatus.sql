@@ -1,1 +1,0 @@
-SELECT e_invoice_status, COUNT(*)FROM fact_gl_actuals GROUP BY e_invoice_status;

@@ -1,1 +1,0 @@
-SELECT * FROM vw_pbi_actuals_vs_budget ORDER BY month_key, entity_id, account_code;

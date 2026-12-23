@@ -1,1 +1,0 @@
-SELECT a.account_code, a.account_name, d.driver_pct FROM dim_accounts a JOIN dim_budget_assumptions d ON a.account_code = d.account_code ORDER BY d.driver_pct DESC;

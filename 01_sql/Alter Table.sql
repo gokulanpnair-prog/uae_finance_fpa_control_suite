@@ -1,1 +1,0 @@
-ALTER TABLE fact_gl_actuals RENAME COLUMN inoice_no TO Invoice_no;

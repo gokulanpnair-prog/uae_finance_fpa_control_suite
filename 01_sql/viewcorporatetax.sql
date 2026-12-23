@@ -1,1 +1,0 @@
-SELECT * FROM vw_uae_ct_monitor;

@@ -1,1 +1,0 @@
-SELECT * FROM vw_pbi_fund_performance;
