@@ -1,0 +1,3 @@
+"entity_id","entity_name","jurisdiction","total_revenue_aed","non_qual_revenue_aed","accounting_profit_aed","non_qual_rev_pct","qfzp_status","estimated_uae_ct_aed"
+"ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP",5156644.00,176482.00,-12776061.00,3.42,"PASS (Within 5% & AED 5M De Minimis)",0.00
+"ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland",4255877.00,0,-13159719.00,0.00,"N/A (Mainland Entity)",0.00

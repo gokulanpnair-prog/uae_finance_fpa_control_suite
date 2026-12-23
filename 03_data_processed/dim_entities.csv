@@ -1,0 +1,3 @@
+entity_id,entity_name,jurisdiction,vat_trn,annual_rev_tier
+ENT_MAIN,Falcon Mainland Operating Services LLC,Mainland,100556677800003,GE_50M
+ENT_DIFC,Falcon DIFC Asset Management Ltd,DIFC_QFZP,100112233400003,GE_50M

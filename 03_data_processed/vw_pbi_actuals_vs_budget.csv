@@ -1,0 +1,223 @@
+"month_key","entity_id","entity_name","jurisdiction","account_code","account_name","category","actual_aed","budget_aed","forecast_v1_aed","raw_variance_aed"
+"2026-01-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","4010","Management Fee Revenue","Revenue",170066.00,183671.28,183671.28,-13605.28
+"2026-01-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","4030","Mainland Corporate Services","Revenue",163144.00,172932.64,172932.64,-9788.64
+"2026-01-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","5010","Sub-Advisory and Custody Fees","Direct_Cost",188519.00,201715.33,201715.33,-13196.33
+"2026-01-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6010","Staff Salaries and Gratuity","Opex",184715.00,195797.90,195797.90,-11082.90
+"2026-01-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6020","Office Lease","Opex",259986.00,259986.00,259986.00,0.00
+"2026-01-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6030","Bloomberg and Data Licenses","Opex",336310.00,353125.50,353125.50,-16815.50
+"2026-01-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6040","Audit and Regulatory Fees","Opex",173428.00,178630.84,178630.84,-5202.84
+"2026-01-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6050","IT and Cloud Subscriptions","Opex",166582.00,183240.20,183240.20,-16658.20
+"2026-01-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6060","Client Travel and Entertainment","Opex",221570.00,230432.80,230432.80,-8862.80
+"2026-01-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","4010","Management Fee Revenue","Revenue",224083.00,242009.64,242009.64,-17926.64
+"2026-01-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","4030","Mainland Corporate Services","Revenue",171467.00,181755.02,181755.02,-10288.02
+"2026-01-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","5010","Sub-Advisory and Custody Fees","Direct_Cost",193751.00,207313.57,207313.57,-13562.57
+"2026-01-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6010","Staff Salaries and Gratuity","Opex",320718.00,339961.08,339961.08,-19243.08
+"2026-01-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6020","Office Lease","Opex",229771.00,229771.00,229771.00,0.00
+"2026-01-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6030","Bloomberg and Data Licenses","Opex",212355.00,222972.75,222972.75,-10617.75
+"2026-01-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6040","Audit and Regulatory Fees","Opex",311436.00,320779.08,320779.08,-9343.08
+"2026-01-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6050","IT and Cloud Subscriptions","Opex",188571.00,207428.10,207428.10,-18857.10
+"2026-01-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6060","Client Travel and Entertainment","Opex",141644.00,147309.76,147309.76,-5665.76
+"2026-02-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","4010","Management Fee Revenue","Revenue",223963.00,241880.04,241880.04,-17917.04
+"2026-02-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","4030","Mainland Corporate Services","Revenue",132032.00,139953.92,139953.92,-7921.92
+"2026-02-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","5010","Sub-Advisory and Custody Fees","Direct_Cost",202869.00,217069.83,217069.83,-14200.83
+"2026-02-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6010","Staff Salaries and Gratuity","Opex",254010.00,269250.60,269250.60,-15240.60
+"2026-02-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6020","Office Lease","Opex",266420.00,266420.00,266420.00,0.00
+"2026-02-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6030","Bloomberg and Data Licenses","Opex",291410.00,305980.50,305980.50,-14570.50
+"2026-02-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6040","Audit and Regulatory Fees","Opex",146214.00,150600.42,150600.42,-4386.42
+"2026-02-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6050","IT and Cloud Subscriptions","Opex",148937.00,163830.70,163830.70,-14893.70
+"2026-02-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6060","Client Travel and Entertainment","Opex",168150.00,174876.00,174876.00,-6726.00
+"2026-02-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","4010","Management Fee Revenue","Revenue",146247.00,157946.76,157946.76,-11699.76
+"2026-02-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","4030","Mainland Corporate Services","Revenue",77307.00,81945.42,81945.42,-4638.42
+"2026-02-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","5010","Sub-Advisory and Custody Fees","Direct_Cost",238352.00,255036.64,255036.64,-16684.64
+"2026-02-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6010","Staff Salaries and Gratuity","Opex",162483.00,172231.98,172231.98,-9748.98
+"2026-02-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6020","Office Lease","Opex",193837.00,193837.00,193837.00,0.00
+"2026-02-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6030","Bloomberg and Data Licenses","Opex",98145.00,103052.25,103052.25,-4907.25
+"2026-02-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6040","Audit and Regulatory Fees","Opex",148440.00,152893.20,152893.20,-4453.20
+"2026-02-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6050","IT and Cloud Subscriptions","Opex",295617.00,325178.70,325178.70,-29561.70
+"2026-02-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6060","Client Travel and Entertainment","Opex",57111.00,59395.44,59395.44,-2284.44
+"2026-03-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","4010","Management Fee Revenue","Revenue",262994.00,284033.52,284033.52,-21039.52
+"2026-03-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","4030","Mainland Corporate Services","Revenue",382392.00,405335.52,405335.52,-22943.52
+"2026-03-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","5010","Sub-Advisory and Custody Fees","Direct_Cost",416065.00,445189.55,445189.55,-29124.55
+"2026-03-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6010","Staff Salaries and Gratuity","Opex",196143.00,207911.58,207911.58,-11768.58
+"2026-03-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6020","Office Lease","Opex",175026.00,175026.00,175026.00,0.00
+"2026-03-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6030","Bloomberg and Data Licenses","Opex",228984.00,240433.20,240433.20,-11449.20
+"2026-03-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6040","Audit and Regulatory Fees","Opex",207971.00,214210.13,214210.13,-6239.13
+"2026-03-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6050","IT and Cloud Subscriptions","Opex",132450.00,145695.00,145695.00,-13245.00
+"2026-03-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6060","Client Travel and Entertainment","Opex",222448.00,231345.92,231345.92,-8897.92
+"2026-03-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","4010","Management Fee Revenue","Revenue",169148.00,182679.84,182679.84,-13531.84
+"2026-03-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","4030","Mainland Corporate Services","Revenue",94752.00,100437.12,100437.12,-5685.12
+"2026-03-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","5010","Sub-Advisory and Custody Fees","Direct_Cost",311529.00,333336.03,333336.03,-21807.03
+"2026-03-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6010","Staff Salaries and Gratuity","Opex",243476.00,258084.56,258084.56,-14608.56
+"2026-03-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6020","Office Lease","Opex",388665.00,388665.00,388665.00,0.00
+"2026-03-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6030","Bloomberg and Data Licenses","Opex",135179.00,141937.95,141937.95,-6758.95
+"2026-03-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6040","Audit and Regulatory Fees","Opex",123446.00,127149.38,127149.38,-3703.38
+"2026-03-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6050","IT and Cloud Subscriptions","Opex",249900.00,274890.00,274890.00,-24990.00
+"2026-03-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6060","Client Travel and Entertainment","Opex",333905.00,347261.20,347261.20,-13356.20
+"2026-04-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","4010","Management Fee Revenue","Revenue",305802.00,330266.16,330266.16,-24464.16
+"2026-04-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","4020","Non-Qualifying Mainland Advisory","Revenue",22009.00,22889.36,22889.36,-880.36
+"2026-04-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","4030","Mainland Corporate Services","Revenue",308924.00,327459.44,327459.44,-18535.44
+"2026-04-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","5010","Sub-Advisory and Custody Fees","Direct_Cost",131658.00,140874.06,140874.06,-9216.06
+"2026-04-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6010","Staff Salaries and Gratuity","Opex",141465.00,149952.90,149952.90,-8487.90
+"2026-04-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6020","Office Lease","Opex",164530.00,164530.00,164530.00,0.00
+"2026-04-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6030","Bloomberg and Data Licenses","Opex",239495.00,251469.75,251469.75,-11974.75
+"2026-04-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6040","Audit and Regulatory Fees","Opex",323607.00,333315.21,333315.21,-9708.21
+"2026-04-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6050","IT and Cloud Subscriptions","Opex",104821.00,115303.10,115303.10,-10482.10
+"2026-04-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6060","Client Travel and Entertainment","Opex",248446.00,258383.84,258383.84,-9937.84
+"2026-04-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","4010","Management Fee Revenue","Revenue",198982.00,214900.56,214900.56,-15918.56
+"2026-04-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","4030","Mainland Corporate Services","Revenue",161276.00,170952.56,170952.56,-9676.56
+"2026-04-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","5010","Sub-Advisory and Custody Fees","Direct_Cost",176792.00,189167.44,189167.44,-12375.44
+"2026-04-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6010","Staff Salaries and Gratuity","Opex",108960.00,115497.60,115497.60,-6537.60
+"2026-04-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6020","Office Lease","Opex",312857.00,312857.00,312857.00,0.00
+"2026-04-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6030","Bloomberg and Data Licenses","Opex",280125.00,294131.25,294131.25,-14006.25
+"2026-04-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6040","Audit and Regulatory Fees","Opex",187677.00,193307.31,193307.31,-5630.31
+"2026-04-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6050","IT and Cloud Subscriptions","Opex",330123.00,363135.30,363135.30,-33012.30
+"2026-04-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6060","Client Travel and Entertainment","Opex",152478.00,158577.12,158577.12,-6099.12
+"2026-05-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","4010","Management Fee Revenue","Revenue",202933.00,219167.64,219167.64,-16234.64
+"2026-05-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","4020","Non-Qualifying Mainland Advisory","Revenue",19905.00,20701.20,20701.20,-796.20
+"2026-05-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","4030","Mainland Corporate Services","Revenue",262058.00,277781.48,277781.48,-15723.48
+"2026-05-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","5010","Sub-Advisory and Custody Fees","Direct_Cost",257542.00,275569.94,275569.94,-18027.94
+"2026-05-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6010","Staff Salaries and Gratuity","Opex",182383.00,193325.98,193325.98,-10942.98
+"2026-05-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6020","Office Lease","Opex",297730.00,297730.00,297730.00,0.00
+"2026-05-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6030","Bloomberg and Data Licenses","Opex",237081.00,248935.05,248935.05,-11854.05
+"2026-05-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6040","Audit and Regulatory Fees","Opex",348712.00,359173.36,359173.36,-10461.36
+"2026-05-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6050","IT and Cloud Subscriptions","Opex",153199.00,168518.90,168518.90,-15319.90
+"2026-05-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6060","Client Travel and Entertainment","Opex",131061.00,136303.44,136303.44,-5242.44
+"2026-05-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","4010","Management Fee Revenue","Revenue",100344.00,108371.52,108371.52,-8027.52
+"2026-05-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","4030","Mainland Corporate Services","Revenue",128478.00,136186.68,136186.68,-7708.68
+"2026-05-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","5010","Sub-Advisory and Custody Fees","Direct_Cost",273077.00,292192.39,292192.39,-19115.39
+"2026-05-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6010","Staff Salaries and Gratuity","Opex",248025.00,262906.50,262906.50,-14881.50
+"2026-05-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6020","Office Lease","Opex",371136.00,371136.00,371136.00,0.00
+"2026-05-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6030","Bloomberg and Data Licenses","Opex",324168.00,340376.40,340376.40,-16208.40
+"2026-05-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6040","Audit and Regulatory Fees","Opex",247415.00,254837.45,254837.45,-7422.45
+"2026-05-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6050","IT and Cloud Subscriptions","Opex",143736.00,158109.60,158109.60,-14373.60
+"2026-05-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6060","Client Travel and Entertainment","Opex",333958.00,347316.32,347316.32,-13358.32
+"2026-06-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","4010","Management Fee Revenue","Revenue",127837.00,138063.96,138063.96,-10226.96
+"2026-06-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","4030","Mainland Corporate Services","Revenue",347609.00,368465.54,368465.54,-20856.54
+"2026-06-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","5010","Sub-Advisory and Custody Fees","Direct_Cost",162914.00,174317.98,174317.98,-11403.98
+"2026-06-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6010","Staff Salaries and Gratuity","Opex",263162.00,278951.72,278951.72,-15789.72
+"2026-06-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6020","Office Lease","Opex",330033.00,330033.00,330033.00,0.00
+"2026-06-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6030","Bloomberg and Data Licenses","Opex",122799.00,128938.95,128938.95,-6139.95
+"2026-06-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6040","Audit and Regulatory Fees","Opex",319023.00,328593.69,328593.69,-9570.69
+"2026-06-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6050","IT and Cloud Subscriptions","Opex",191066.00,210172.60,210172.60,-19106.60
+"2026-06-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6060","Client Travel and Entertainment","Opex",184920.00,192316.80,192316.80,-7396.80
+"2026-06-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","4010","Management Fee Revenue","Revenue",235098.00,253905.84,253905.84,-18807.84
+"2026-06-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","4030","Mainland Corporate Services","Revenue",211798.00,224505.88,224505.88,-12707.88
+"2026-06-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","5010","Sub-Advisory and Custody Fees","Direct_Cost",140850.00,150709.50,150709.50,-9859.50
+"2026-06-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6010","Staff Salaries and Gratuity","Opex",159311.00,168869.66,168869.66,-9558.66
+"2026-06-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6020","Office Lease","Opex",226938.00,226938.00,226938.00,0.00
+"2026-06-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6030","Bloomberg and Data Licenses","Opex",202953.00,213100.65,213100.65,-10147.65
+"2026-06-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6040","Audit and Regulatory Fees","Opex",189299.00,194977.97,194977.97,-5678.97
+"2026-06-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6050","IT and Cloud Subscriptions","Opex",52411.00,57652.10,57652.10,-5241.10
+"2026-06-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6060","Client Travel and Entertainment","Opex",207997.00,216316.88,216316.88,-8319.88
+"2026-07-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","4010","Management Fee Revenue","Revenue",59410.00,64162.80,64162.80,-4752.80
+"2026-07-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","4030","Mainland Corporate Services","Revenue",252638.00,267796.28,267796.28,-15158.28
+"2026-07-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","5010","Sub-Advisory and Custody Fees","Direct_Cost",110742.00,118493.94,118493.94,-7751.94
+"2026-07-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6010","Staff Salaries and Gratuity","Opex",273831.00,290260.86,290260.86,-16429.86
+"2026-07-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6020","Office Lease","Opex",75090.00,75090.00,75090.00,0.00
+"2026-07-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6030","Bloomberg and Data Licenses","Opex",244348.00,256565.40,256565.40,-12217.40
+"2026-07-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6040","Audit and Regulatory Fees","Opex",160689.00,165509.67,165509.67,-4820.67
+"2026-07-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6050","IT and Cloud Subscriptions","Opex",105581.00,116139.10,116139.10,-10558.10
+"2026-07-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6060","Client Travel and Entertainment","Opex",157447.00,163744.88,163744.88,-6297.88
+"2026-07-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","4010","Management Fee Revenue","Revenue",224329.00,242275.32,242275.32,-17946.32
+"2026-07-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","4030","Mainland Corporate Services","Revenue",177352.00,187993.12,187993.12,-10641.12
+"2026-07-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","5010","Sub-Advisory and Custody Fees","Direct_Cost",107557.00,115085.99,115085.99,-7528.99
+"2026-07-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6010","Staff Salaries and Gratuity","Opex",156146.00,165514.76,165514.76,-9368.76
+"2026-07-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6020","Office Lease","Opex",137517.00,137517.00,137517.00,0.00
+"2026-07-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6030","Bloomberg and Data Licenses","Opex",204570.00,214798.50,214798.50,-10228.50
+"2026-07-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6040","Audit and Regulatory Fees","Opex",171179.00,176314.37,176314.37,-5135.37
+"2026-07-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6050","IT and Cloud Subscriptions","Opex",275351.00,302886.10,302886.10,-27535.10
+"2026-07-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6060","Client Travel and Entertainment","Opex",114396.00,118971.84,118971.84,-4575.84
+"2026-08-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","4010","Management Fee Revenue","Revenue",271849.00,293596.92,293596.92,-21747.92
+"2026-08-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","4020","Non-Qualifying Mainland Advisory","Revenue",14247.00,14816.88,14816.88,-569.88
+"2026-08-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","4030","Mainland Corporate Services","Revenue",284609.00,301685.54,301685.54,-17076.54
+"2026-08-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","5010","Sub-Advisory and Custody Fees","Direct_Cost",235024.00,251475.68,251475.68,-16451.68
+"2026-08-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6010","Staff Salaries and Gratuity","Opex",202503.00,214653.18,214653.18,-12150.18
+"2026-08-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6020","Office Lease","Opex",265679.00,265679.00,265679.00,0.00
+"2026-08-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6030","Bloomberg and Data Licenses","Opex",233044.00,244696.20,244696.20,-11652.20
+"2026-08-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6040","Audit and Regulatory Fees","Opex",259489.00,267273.67,267273.67,-7784.67
+"2026-08-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6050","IT and Cloud Subscriptions","Opex",268457.00,295302.70,295302.70,-26845.70
+"2026-08-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6060","Client Travel and Entertainment","Opex",328198.00,341325.92,341325.92,-13127.92
+"2026-08-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","4010","Management Fee Revenue","Revenue",257438.00,278033.04,278033.04,-20595.04
+"2026-08-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","4030","Mainland Corporate Services","Revenue",245706.00,260448.36,260448.36,-14742.36
+"2026-08-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","5010","Sub-Advisory and Custody Fees","Direct_Cost",245662.00,262858.34,262858.34,-17196.34
+"2026-08-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6010","Staff Salaries and Gratuity","Opex",191860.00,203371.60,203371.60,-11511.60
+"2026-08-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6020","Office Lease","Opex",200216.00,200216.00,200216.00,0.00
+"2026-08-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6030","Bloomberg and Data Licenses","Opex",258675.00,271608.75,271608.75,-12933.75
+"2026-08-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6040","Audit and Regulatory Fees","Opex",350370.00,360881.10,360881.10,-10511.10
+"2026-08-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6050","IT and Cloud Subscriptions","Opex",316945.00,348639.50,348639.50,-31694.50
+"2026-08-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6060","Client Travel and Entertainment","Opex",262266.00,272756.64,272756.64,-10490.64
+"2026-09-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","4010","Management Fee Revenue","Revenue",116791.00,126134.28,126134.28,-9343.28
+"2026-09-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","4020","Non-Qualifying Mainland Advisory","Revenue",33167.00,34493.68,34493.68,-1326.68
+"2026-09-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","4030","Mainland Corporate Services","Revenue",228654.00,242373.24,242373.24,-13719.24
+"2026-09-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","5010","Sub-Advisory and Custody Fees","Direct_Cost",188756.00,201968.92,201968.92,-13212.92
+"2026-09-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6010","Staff Salaries and Gratuity","Opex",205548.00,217880.88,217880.88,-12332.88
+"2026-09-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6020","Office Lease","Opex",269846.00,269846.00,269846.00,0.00
+"2026-09-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6030","Bloomberg and Data Licenses","Opex",165272.00,173535.60,173535.60,-8263.60
+"2026-09-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6040","Audit and Regulatory Fees","Opex",166124.00,171107.72,171107.72,-4983.72
+"2026-09-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6050","IT and Cloud Subscriptions","Opex",213985.00,235383.50,235383.50,-21398.50
+"2026-09-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6060","Client Travel and Entertainment","Opex",170706.00,177534.24,177534.24,-6828.24
+"2026-09-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","4010","Management Fee Revenue","Revenue",94769.00,102350.52,102350.52,-7581.52
+"2026-09-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","4030","Mainland Corporate Services","Revenue",199354.00,211315.24,211315.24,-11961.24
+"2026-09-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","5010","Sub-Advisory and Custody Fees","Direct_Cost",67169.00,71870.83,71870.83,-4701.83
+"2026-09-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6010","Staff Salaries and Gratuity","Opex",107210.00,113642.60,113642.60,-6432.60
+"2026-09-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6020","Office Lease","Opex",179642.00,179642.00,179642.00,0.00
+"2026-09-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6030","Bloomberg and Data Licenses","Opex",246764.00,259102.20,259102.20,-12338.20
+"2026-09-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6040","Audit and Regulatory Fees","Opex",141716.00,145967.48,145967.48,-4251.48
+"2026-09-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6050","IT and Cloud Subscriptions","Opex",204734.00,225207.40,225207.40,-20473.40
+"2026-09-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6060","Client Travel and Entertainment","Opex",58276.00,60607.04,60607.04,-2331.04
+"2026-10-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","4010","Management Fee Revenue","Revenue",153582.00,165868.56,165868.56,-12286.56
+"2026-10-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","4020","Non-Qualifying Mainland Advisory","Revenue",12186.00,12673.44,12673.44,-487.44
+"2026-10-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","4030","Mainland Corporate Services","Revenue",195189.00,206900.34,206900.34,-11711.34
+"2026-10-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","5010","Sub-Advisory and Custody Fees","Direct_Cost",113737.00,121698.59,121698.59,-7961.59
+"2026-10-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6010","Staff Salaries and Gratuity","Opex",262019.00,277740.14,277740.14,-15721.14
+"2026-10-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6020","Office Lease","Opex",127088.00,127088.00,127088.00,0.00
+"2026-10-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6030","Bloomberg and Data Licenses","Opex",140020.00,147021.00,147021.00,-7001.00
+"2026-10-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6040","Audit and Regulatory Fees","Opex",184212.00,189738.36,189738.36,-5526.36
+"2026-10-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6050","IT and Cloud Subscriptions","Opex",120593.00,132652.30,132652.30,-12059.30
+"2026-10-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6060","Client Travel and Entertainment","Opex",235351.00,244765.04,244765.04,-9414.04
+"2026-10-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","4010","Management Fee Revenue","Revenue",298271.00,322132.68,322132.68,-23861.68
+"2026-10-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","4030","Mainland Corporate Services","Revenue",150305.00,159323.30,159323.30,-9018.30
+"2026-10-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","5010","Sub-Advisory and Custody Fees","Direct_Cost",328073.00,351038.11,351038.11,-22965.11
+"2026-10-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6010","Staff Salaries and Gratuity","Opex",274153.00,290602.18,290602.18,-16449.18
+"2026-10-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6020","Office Lease","Opex",159429.00,159429.00,159429.00,0.00
+"2026-10-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6030","Bloomberg and Data Licenses","Opex",199053.00,209005.65,209005.65,-9952.65
+"2026-10-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6040","Audit and Regulatory Fees","Opex",222004.00,228664.12,228664.12,-6660.12
+"2026-10-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6050","IT and Cloud Subscriptions","Opex",305894.00,336483.40,336483.40,-30589.40
+"2026-10-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6060","Client Travel and Entertainment","Opex",219615.00,228399.60,228399.60,-8784.60
+"2026-11-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","4010","Management Fee Revenue","Revenue",72777.00,78599.16,78599.16,-5822.16
+"2026-11-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","4020","Non-Qualifying Mainland Advisory","Revenue",74968.00,77966.72,77966.72,-2998.72
+"2026-11-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","4030","Mainland Corporate Services","Revenue",142823.00,151392.38,151392.38,-8569.38
+"2026-11-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","5010","Sub-Advisory and Custody Fees","Direct_Cost",308562.00,330161.34,330161.34,-21599.34
+"2026-11-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6010","Staff Salaries and Gratuity","Opex",323264.00,342659.84,342659.84,-19395.84
+"2026-11-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6020","Office Lease","Opex",164728.00,164728.00,164728.00,0.00
+"2026-11-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6030","Bloomberg and Data Licenses","Opex",199289.00,209253.45,209253.45,-9964.45
+"2026-11-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6040","Audit and Regulatory Fees","Opex",284109.00,292632.27,292632.27,-8523.27
+"2026-11-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6050","IT and Cloud Subscriptions","Opex",269637.00,296600.70,296600.70,-26963.70
+"2026-11-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6060","Client Travel and Entertainment","Opex",250960.00,260998.40,260998.40,-10038.40
+"2026-11-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","4010","Management Fee Revenue","Revenue",244306.00,263850.48,263850.48,-19544.48
+"2026-11-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","4030","Mainland Corporate Services","Revenue",110077.00,116681.62,116681.62,-6604.62
+"2026-11-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","5010","Sub-Advisory and Custody Fees","Direct_Cost",241030.00,257902.10,257902.10,-16872.10
+"2026-11-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6010","Staff Salaries and Gratuity","Opex",70626.00,74863.56,74863.56,-4237.56
+"2026-11-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6020","Office Lease","Opex",355006.00,355006.00,355006.00,0.00
+"2026-11-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6030","Bloomberg and Data Licenses","Opex",232758.00,244395.90,244395.90,-11637.90
+"2026-11-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6040","Audit and Regulatory Fees","Opex",134730.00,138771.90,138771.90,-4041.90
+"2026-11-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6050","IT and Cloud Subscriptions","Opex",115317.00,126848.70,126848.70,-11531.70
+"2026-11-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6060","Client Travel and Entertainment","Opex",167081.00,173764.24,173764.24,-6683.24
+"2026-12-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","4010","Management Fee Revenue","Revenue",166475.00,179793.00,179793.00,-13318.00
+"2026-12-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","4030","Mainland Corporate Services","Revenue",145611.00,154347.66,154347.66,-8736.66
+"2026-12-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","5010","Sub-Advisory and Custody Fees","Direct_Cost",231903.00,248136.21,248136.21,-16233.21
+"2026-12-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6010","Staff Salaries and Gratuity","Opex",207170.00,219600.20,219600.20,-12430.20
+"2026-12-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6020","Office Lease","Opex",120824.00,120824.00,120824.00,0.00
+"2026-12-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6030","Bloomberg and Data Licenses","Opex",220766.00,231804.30,231804.30,-11038.30
+"2026-12-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6040","Audit and Regulatory Fees","Opex",287995.00,296634.85,296634.85,-8639.85
+"2026-12-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6050","IT and Cloud Subscriptions","Opex",232614.00,255875.40,255875.40,-23261.40
+"2026-12-01","ENT_DIFC","Falcon DIFC Asset Management Ltd","DIFC_QFZP","6060","Client Travel and Entertainment","Opex",223651.00,232597.04,232597.04,-8946.04
+"2026-12-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","4010","Management Fee Revenue","Revenue",161800.00,174744.00,174744.00,-12944.00
+"2026-12-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","4030","Mainland Corporate Services","Revenue",173190.00,183581.40,183581.40,-10391.40
+"2026-12-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","5010","Sub-Advisory and Custody Fees","Direct_Cost",202277.00,216436.39,216436.39,-14159.39
+"2026-12-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6010","Staff Salaries and Gratuity","Opex",107308.00,113746.48,113746.48,-6438.48
+"2026-12-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6020","Office Lease","Opex",146740.00,146740.00,146740.00,0.00
+"2026-12-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6030","Bloomberg and Data Licenses","Opex",257660.00,270543.00,270543.00,-12883.00
+"2026-12-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6040","Audit and Regulatory Fees","Opex",189992.00,195691.76,195691.76,-5699.76
+"2026-12-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6050","IT and Cloud Subscriptions","Opex",141114.00,155225.40,155225.40,-14111.40
+"2026-12-01","ENT_MAIN","Falcon Mainland Operating Services LLC","Mainland","6060","Client Travel and Entertainment","Opex",98898.00,102853.92,102853.92,-3955.92

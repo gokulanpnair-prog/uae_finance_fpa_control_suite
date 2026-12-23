@@ -1,0 +1,11 @@
+account_code,account_name,statement_type,category,is_qualifying_qfzp
+4010,Management Fee Revenue,PL,Revenue,t
+4020,Non-Qualifying Mainland Advisory,PL,Revenue,f
+4030,Mainland Corporate Services,PL,Revenue,t
+5010,Sub-Advisory and Custody Fees,PL,Direct_Cost,t
+6010,Staff Salaries and Gratuity,PL,Opex,t
+6020,Office Lease,PL,Opex,t
+6030,Bloomberg and Data Licenses,PL,Opex,t
+6040,Audit and Regulatory Fees,PL,Opex,t
+6050,IT and Cloud Subscriptions,PL,Opex,t
+6060,Client Travel and Entertainment,PL,Opex,t
